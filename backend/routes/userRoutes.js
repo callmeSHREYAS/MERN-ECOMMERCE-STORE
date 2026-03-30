@@ -9,7 +9,7 @@ import {
   deleteUserById,
   getUserById,
   updateUserById,
-} from "../controllers/userController.js";
+} from "../controllers/userController.js" ;
 
 import { authenticate, authorizeAdmin } from "../middlewares/authMiddleware.js";
 
